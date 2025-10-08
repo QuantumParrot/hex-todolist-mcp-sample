@@ -1,0 +1,23 @@
+// 請把這個檔案放在 .vscode 資料夾裡面
+
+{
+    "servers": {
+
+        "hex-todolist-mcp": {
+
+            // MCP Server 的類型，stdio 代表標準輸入輸出
+
+            "type": "stdio",
+
+            // 要執行的檔案 ( MCP Server 的進入點 / 主程式 ) 路徑
+
+            "args": ["index.js"],
+
+            // 啟動 MCP Server 的指令
+
+            "command": "node"
+
+        }
+
+    }
+}

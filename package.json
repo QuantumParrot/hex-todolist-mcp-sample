@@ -1,0 +1,16 @@
+{
+
+  "name": "hex-todolist-mcp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+
+  "dependencies": {
+
+    "@modelcontextprotocol/sdk": "^1.19.1",
+    "axios": "^1.12.2",
+    "zod": "^3.25.76"
+  
+  }
+
+}
